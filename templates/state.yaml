@@ -1,0 +1,12 @@
+lane_id: example-lane
+status: active
+last_success_at: "1970-01-01T00:00:00+00:00"
+overlap_minutes: 10
+pending: []
+last_run:
+  started_at: null
+  ended_at: null
+  status: never-run
+  artifact: null
+known_blockers: []
+
